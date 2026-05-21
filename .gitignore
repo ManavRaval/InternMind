@@ -1,0 +1,35 @@
+# === Data files (personal logs — never expose) ===
+*.xlsx
+*.xls
+*.csv
+
+# === Secrets & environment variables ===
+.env
+.env.local
+.env.*
+
+# === Python cache ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# === Virtual environment ===
+venv/
+.venv/
+env/
+ENV/
+
+# === IDE / editor ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === MCP config (may contain local paths) ===
+claude_desktop_config.json
